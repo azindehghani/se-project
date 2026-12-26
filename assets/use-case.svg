@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="610" viewBox="0 0 960 610" role="img" aria-label="موارد کاربرد سامانهٔ امانت">
+<defs><g id="person" stroke="#72234d" fill="none" stroke-width="5" stroke-linecap="round"><circle cy="-44" r="15"/><path d="M0 -29V17M-32 -11H32M-23 49L0 17 23 49"/></g></defs>
+<rect width="960" height="610" rx="26" fill="#fff6fa"/>
+<rect x="218" y="20" width="524" height="570" rx="12" stroke="#ab326a" fill="white" stroke-width="2"/>
+<path d="M136 209L332 120M136 209L332 220M136 209L332 320M824 459L628 420M824 459L628 520" stroke="#8d6880" stroke-width="2" fill="none"/>
+<use href="#person" x="104" y="220"/><use href="#person" x="856" y="470"/>
+<g fill="#4a1534" font-family="Tahoma,Arial,sans-serif" font-size="24" text-anchor="middle" direction="rtl">
+<text x="480" y="58" font-weight="bold">سامانهٔ امانت کتابخانه</text>
+<text x="104" y="310">کتابدار</text><text x="856" y="560">عضو</text>
+<ellipse cx="480" cy="120" rx="148" ry="38" fill="#ffe5f1" stroke="#ad326b" stroke-width="2"/><text x="480" y="128">ثبت عنوان و بارکد</text>
+<ellipse cx="480" cy="220" rx="148" ry="38" fill="#ffe5f1" stroke="#ad326b" stroke-width="2"/><text x="480" y="228">ثبت امانت</text>
+<ellipse cx="480" cy="320" rx="148" ry="38" fill="#ffe5f1" stroke="#ad326b" stroke-width="2"/><text x="480" y="328">ثبت بازگشت</text>
+<ellipse cx="480" cy="420" rx="148" ry="38" fill="#ffe5f1" stroke="#ad326b" stroke-width="2"/><text x="480" y="428">جست‌وجوی کتاب</text>
+<ellipse cx="480" cy="520" rx="148" ry="38" fill="#ffe5f1" stroke="#ad326b" stroke-width="2"/><text x="480" y="528">تمدید امانت</text>
+</g></svg>
